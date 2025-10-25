@@ -1,0 +1,142 @@
+/* 🌈 Clean Background */
+body {
+  font-family: "Poppins", sans-serif;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  background: #587091; /* light professional bg */
+  color: #333;
+}
+
+/* 🎮 Main Game Card */
+.main {
+  margin: 20px;
+  padding: 30px;
+  width: 90%;
+  max-width: 480px;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  animation: fadeUp 0.6s ease;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.main:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+/* ✨ Fade In Up Animation */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* 📝 Heading */
+h1 {
+  font-size: 1.9rem;
+  margin-bottom: 12px;
+  color: #2c3e50;
+  font-weight: 700;
+}
+
+#score-display {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+/* 🎨 Game Box Container */
+#game-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+/* 🎨 Color Boxes */
+.color-box {
+  width: 80px;
+  height: 80px;
+  border-radius: 10px;
+  background: #ecf0f1;
+  border: 1px solid #ddd;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  cursor: pointer;
+}
+
+.color-box:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* 🎯 Buttons Group */
+.button-group {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+
+/* 🎯 Professional Buttons */
+button {
+  flex: 1;
+  min-width: 90px;
+  max-width: 140px;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: none;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #3498db; /* default blue */
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.3s ease;
+}
+
+/* 🎯 Different Colors for Difficulty */
+button:nth-child(1) {
+  background: #27ae60; /* Easy = Green */
+}
+button:nth-child(2) {
+  background: #f39c12; /* Medium = Orange */
+}
+button:nth-child(3) {
+  background: #c0392b; /* Hard = Red */
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  opacity: 0.9;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  display: block;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 500px) {
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .color-box {
+    width: 65px;
+    height: 65px;
+  }
+
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+
